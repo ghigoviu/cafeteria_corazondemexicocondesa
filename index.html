@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corazón de México | Barra de Especialidad · Condesa</title>
+    <meta name="description" content="Café de especialidad, arte y comunidad en el corazón de la Condesa. Iztaccíhuatl 16, CDMX.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Grain Overlay -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Sticky Promo Bar -->
+    <div class="promo-bar" id="promo-bar">
+        <i class="ph ph-tag-simple"></i>
+        <span>¡$100 OFF en tu primera suscripción con el código: <strong>CONDESA</strong>!</span>
+        <button class="promo-close" id="promo-close" aria-label="Cerrar"><i class="ph ph-x"></i></button>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="navbar">
+        <div class="header-left">
+            <button class="menu-btn" aria-label="Abrir menú" id="menu-toggle">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+        <div class="header-center">
+            <a href="#" class="logo" aria-label="Corazón de México - Inicio">
+                <span class="logo-eyebrow">Barra de Especialidad</span>
+                <span class="logo-text">Corazón de México</span>
+            </a>
+        </div>
+        <div class="header-right">
+            <button class="icon-btn" aria-label="Buscar"><i class="ph ph-magnifying-glass"></i></button>
+            <button class="icon-btn" aria-label="Perfil"><i class="ph ph-user-circle"></i></button>
+            <button class="icon-btn cart-btn" aria-label="Carrito" id="open-cart">
+                <i class="ph ph-shopping-bag"></i>
+                <span class="cart-count">2</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Drawer Menu -->
+    <nav class="drawer-menu" id="drawer" aria-label="Menú principal">
+        <div class="drawer-header">
+            <span class="drawer-brand">Corazón de México</span>
+            <button class="close-btn" id="close-menu" aria-label="Cerrar menú"><i class="ph ph-x"></i></button>
+        </div>
+        <ul class="drawer-links">
+            <li><a href="#shop"><span>Shop</span><i class="ph ph-arrow-right"></i></a></li>
+            <li><a href="#suscripciones"><span>Suscripciones</span><i class="ph ph-arrow-right"></i></a></li>
+            <li><a href="#brew-guides"><span>Brew Guides</span><i class="ph ph-arrow-right"></i></a></li>
+            <li><a href="#visita"><span>Ubicaciones</span><i class="ph ph-arrow-right"></i></a></li>
+        </ul>
+        <div class="drawer-footer">
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                <a href="#" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+            </div>
+            <p class="drawer-address"><i class="ph ph-map-pin"></i> Iztaccíhuatl 16, Condesa</p>
+        </div>
+    </nav>
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+
+    <main>
+
+        <!-- ===================== HERO ===================== -->
+        <section class="hero-section" id="inicio">
+            <!-- Parallax layers -->
+            <div class="hero-layer hero-bg parallax-far" data-parallax="0.3"
+                 style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2670&auto=format&fit=crop');"></div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+
+            <!-- Alebrije floating blobs -->
+            <div class="alebrije-blob blob-terracotta blob-1" aria-hidden="true"></div>
+            <div class="alebrije-blob blob-teal blob-2" aria-hidden="true"></div>
+            <div class="alebrije-blob blob-ochre blob-3" aria-hidden="true"></div>
+            <div class="alebrije-blob blob-berry blob-4" aria-hidden="true"></div>
+            <div class="alebrije-blob blob-lilac blob-5" aria-hidden="true"></div>
+            <div class="alebrije-blob blob-coral blob-6" aria-hidden="true"></div>
+
+            <!-- Hero Content -->
+            <div class="hero-content">
+                <div class="hero-label frame-animate fade-up">
+                    <i class="ph ph-star-four"></i>
+                    <span>Condesa · CDMX</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line"><span class="title-word reveal-clip">El alma de la</span></span>
+                    <span class="title-line title-accent"><span class="title-word reveal-clip" style="transition-delay:0.15s">Condesa</span></span>
+                    <span class="title-line"><span class="title-word reveal-clip" style="transition-delay:0.3s">en cada taza.</span></span>
+                </h1>
+                <p class="hero-subtitle frame-animate fade-up" style="transition-delay:0.5s">
+                    Mucho más que una cafetería: un espacio donde el arte y el café son uno.
+                </p>
+                <div class="hero-ctas frame-animate fade-up" style="transition-delay:0.65s">
+                    <a href="#shop" class="btn btn-primary">
+                        <i class="ph ph-coffee"></i> Comprar Café
+                    </a>
+                    <a href="#historia" class="btn btn-outline-light">
+                        Nuestra Historia <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator" aria-hidden="true">
+                <div class="scroll-line"></div>
+                <span>Descubrir</span>
+            </div>
+        </section>
+
+        <!-- Alebrije Color Strip -->
+        <div class="alebrije-strip" aria-hidden="true">
+            <div class="strip-seg" style="background:var(--accent-terracotta)"></div>
+            <div class="strip-seg" style="background:var(--accent-teal)"></div>
+            <div class="strip-seg" style="background:var(--accent-ochre)"></div>
+            <div class="strip-seg" style="background:var(--accent-berry)"></div>
+            <div class="strip-seg" style="background:var(--accent-lilac)"></div>
+        </div>
+
+        <!-- ===================== QUICK ACCESS ===================== -->
+        <section class="quick-access" aria-label="Acceso rápido">
+            <div class="container quick-grid frame-animate stagger-up">
+                <a href="#suscripciones" class="quick-item">
+                    <div class="quick-circle" style="--q-color: var(--accent-terracotta)">
+                        <i class="ph ph-package"></i>
+                    </div>
+                    <span class="quick-label">Suscripciones</span>
+                </a>
+                <a href="#shop" class="quick-item">
+                    <div class="quick-circle" style="--q-color: var(--accent-teal)">
+                        <i class="ph ph-coffee"></i>
+                    </div>
+                    <span class="quick-label">Grano</span>
+                </a>
+                <a href="#artistas" class="quick-item">
+                    <div class="quick-circle" style="--q-color: var(--accent-berry)">
+                        <i class="ph ph-paint-brush"></i>
+                    </div>
+                    <span class="quick-label">Merch de Autor</span>
+                </a>
+                <a href="#brew-guides" class="quick-item">
+                    <div class="quick-circle" style="--q-color: var(--accent-ochre)">
+                        <i class="ph ph-chalkboard-teacher"></i>
+                    </div>
+                    <span class="quick-label">Talleres</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ===================== HISTORIA ===================== -->
+        <section class="historia-section section-padding" id="historia" aria-label="Nuestra historia">
+            <div class="container historia-grid">
+                <!-- Image column -->
+                <div class="historia-img-wrapper frame-animate fade-right">
+                    <div class="historia-img parallax-element" data-parallax="0.12"
+                         style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=2574&auto=format&fit=crop');"></div>
+                    <div class="historia-img-badge">
+                        <i class="ph ph-map-pin-simple-area"></i>
+                        <span>Iztaccíhuatl 16</span>
+                    </div>
+                </div>
+
+                <!-- Text column -->
+                <div class="historia-text">
+                    <span class="section-eyebrow frame-animate fade-up">Nuestra Historia</span>
+                    <h2 class="section-title frame-animate fade-up" style="transition-delay:0.1s">
+                        Nació en el<br>
+                        <em>corazón</em> de la<br>
+                        Condesa.
+                    </h2>
+                    <p class="historia-desc frame-animate fade-up" style="transition-delay:0.2s">
+                        En Iztaccíhuatl 16, convertimos el café en un acto creativo. Cada origen que servimos lleva el trabajo de manos que cultivan con pasión.
+                    </p>
+                    <a href="#visita" class="btn btn-primary frame-animate fade-up" style="transition-delay:0.3s">
+                        Ven a conocernos <i class="ph ph-arrow-right"></i>
+                    </a>
+
+                    <!-- Stats -->
+                    <div class="historia-stats frame-animate fade-up" style="transition-delay:0.4s">
+                        <div class="stat-item">
+                            <span class="stat-num" data-target="4">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Años en la Condesa</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-num" data-target="12">0</span>
+                            <span class="stat-label">Orígenes de Café</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Artistas Colaboradores</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== BESTSELLERS ===================== -->
+        <section class="bestsellers section-padding" id="shop" aria-label="Productos destacados">
+            <div class="container">
+                <div class="section-header text-center frame-animate fade-up">
+                    <span class="section-eyebrow">Lo más amado</span>
+                    <h2 class="section-title">Nuestros Favoritos</h2>
+                    <p class="section-desc">Granos seleccionados con el corazón.</p>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Card 1 -->
+                    <article class="product-card frame-animate fade-up" style="--card-accent: var(--accent-terracotta)">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?q=80&w=2670&auto=format&fit=crop"
+                                 alt="Café Mezcla Oaxaca Alebrije" class="product-img" loading="lazy">
+                            <div class="product-hover-overlay">
+                                <div class="tasting-notes">
+                                    <span class="note"><i class="ph ph-cookie"></i> Chocolate</span>
+                                    <span class="note"><i class="ph ph-drop"></i> Miel</span>
+                                    <span class="note"><i class="ph ph-flower-lotus"></i> Floral</span>
+                                </div>
+                                <button class="btn btn-quick-add">Agregar rápido <i class="ph ph-plus"></i></button>
+                            </div>
+                            <div class="product-badge">Más vendido</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Mezcla Oaxaca "Alebrije"</h3>
+                            <p class="product-roast"><i class="ph ph-flame"></i> Tueste Medio</p>
+                            <p class="product-price">$340 <span class="price-unit">MXN · 250g</span></p>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="product-card frame-animate fade-up" style="transition-delay:0.1s; --card-accent: var(--accent-teal)">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?q=80&w=2648&auto=format&fit=crop"
+                                 alt="Café Chiapas Finca El Edén" class="product-img" loading="lazy">
+                            <div class="product-hover-overlay">
+                                <div class="tasting-notes">
+                                    <span class="note"><i class="ph ph-candy"></i> Caramelo</span>
+                                    <span class="note"><i class="ph ph-circle-dashed"></i> Frutos Rojos</span>
+                                </div>
+                                <button class="btn btn-quick-add">Agregar rápido <i class="ph ph-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Chiapas Finca "El Edén"</h3>
+                            <p class="product-roast"><i class="ph ph-flame"></i> Tueste Claro</p>
+                            <p class="product-price">$380 <span class="price-unit">MXN · 250g</span></p>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="product-card frame-animate fade-up" style="transition-delay:0.2s; --card-accent: var(--accent-ochre)">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1611564494260-6f21b80af7ea?q=80&w=2548&auto=format&fit=crop"
+                                 alt="Café Veracruz Natural" class="product-img" loading="lazy">
+                            <div class="product-hover-overlay">
+                                <div class="tasting-notes">
+                                    <span class="note"><i class="ph ph-orange-slice"></i> Cítrico</span>
+                                    <span class="note"><i class="ph ph-star"></i> Jazmín</span>
+                                    <span class="note"><i class="ph ph-wine"></i> Vino</span>
+                                </div>
+                                <button class="btn btn-quick-add">Agregar rápido <i class="ph ph-plus"></i></button>
+                            </div>
+                            <div class="product-badge badge-new">Nuevo</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Veracruz Natural "Sol"</h3>
+                            <p class="product-roast"><i class="ph ph-flame"></i> Tueste Claro</p>
+                            <p class="product-price">$410 <span class="price-unit">MXN · 250g</span></p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="products-cta text-center frame-animate fade-up">
+                    <a href="#shop" class="btn btn-outline">
+                        Ver catálogo completo <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ARTISTAS ===================== -->
+        <section class="artistas-section section-padding" id="artistas" aria-label="Arte y colaboradores">
+            <div class="artistas-pattern" aria-hidden="true"></div>
+            <div class="container">
+                <div class="artistas-header text-center frame-animate fade-up">
+                    <span class="section-eyebrow eyebrow-light">Arte & Identidad</span>
+                    <h2 class="section-title title-light">El arte detrás<br>de cada taza.</h2>
+                    <p class="section-desc desc-light">
+                        Colaboramos con ilustradores de la Condesa para hacer de cada empaque una obra coleccionable.
+                    </p>
+                </div>
+
+                <div class="artistas-grid">
+                    <!-- Artist Card 1 -->
+                    <div class="artist-card tilt-card frame-animate fade-up" style="transition-delay:0.1s">
+                        <div class="artist-img" style="background-image: url('https://images.unsplash.com/photo-1461009683693-342af2f2d6ce?q=80&w=2680&auto=format&fit=crop');"></div>
+                        <div class="artist-info">
+                            <span class="artist-tag"><i class="ph ph-palette"></i> Ilustración</span>
+                            <h3>Sofia Ramos</h3>
+                            <p>"Cada alebrije que dibujo es la Condesa vista desde adentro."</p>
+                            <a href="#" class="btn-link">Ver colección <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Artist Card 2 -->
+                    <div class="artist-card tilt-card frame-animate fade-up" style="transition-delay:0.2s">
+                        <div class="artist-img" style="background-image: url('https://images.unsplash.com/photo-1490750967868-88df5691166a?q=80&w=2670&auto=format&fit=crop');"></div>
+                        <div class="artist-info">
+                            <span class="artist-tag"><i class="ph ph-pencil-simple"></i> Cerámica</span>
+                            <h3>Marcos Villanueva</h3>
+                            <p>"Modelar una taza es como preparar un espresso: precisión y alma."</p>
+                            <a href="#" class="btn-link">Ver colección <i class="ph ph-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Merch CTA Card -->
+                    <div class="artist-card artist-cta-card frame-animate scale-in" style="transition-delay:0.3s">
+                        <div class="artist-cta-inner">
+                            <i class="ph ph-t-shirt cta-icon"></i>
+                            <h3>Merch de Autor</h3>
+                            <p>Playeras, tazas y stickers únicos. Arte local en tus manos.</p>
+                            <a href="#" class="btn btn-light-solid">
+                                Explorar Merch <i class="ph ph-arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SUSCRIPCIONES ===================== -->
+        <section class="subscription-block section-padding" id="suscripciones" aria-label="Suscripción de café">
+            <div class="sub-blob-left" aria-hidden="true"></div>
+            <div class="sub-blob-right" aria-hidden="true"></div>
+            <div class="container container-sm text-center">
+                <span class="section-eyebrow eyebrow-terracotta frame-animate fade-up">Club de suscripción</span>
+                <h2 class="section-title frame-animate fade-up" style="transition-delay:0.1s">
+                    Suscríbete<br>al Corazón.
+                </h2>
+                <p class="section-desc frame-animate fade-up" style="transition-delay:0.2s">
+                    Tu café favorito llega a tu puerta. Cada envío incluye una obra de arte coleccionable.
+                </p>
+
+                <div class="subscription-steps frame-animate stagger-up" style="transition-delay:0.3s">
+                    <div class="step">
+                        <div class="step-num">
+                            <i class="ph ph-coffee"></i>
+                        </div>
+                        <span class="step-label">Elige tu café</span>
+                    </div>
+                    <div class="step-arrow" aria-hidden="true"><i class="ph ph-arrow-right"></i></div>
+                    <div class="step">
+                        <div class="step-num">
+                            <i class="ph ph-calendar-blank"></i>
+                        </div>
+                        <span class="step-label">Elige frecuencia</span>
+                    </div>
+                    <div class="step-arrow" aria-hidden="true"><i class="ph ph-arrow-right"></i></div>
+                    <div class="step">
+                        <div class="step-num">
+                            <i class="ph ph-gift"></i>
+                        </div>
+                        <span class="step-label">Recibe arte</span>
+                    </div>
+                </div>
+
+                <a href="#" class="btn btn-dark btn-lg frame-animate scale-in" style="transition-delay:0.5s">
+                    <i class="ph ph-heart"></i> Crear mi Suscripción
+                </a>
+            </div>
+        </section>
+
+        <!-- ===================== COFFEE QUIZ ===================== -->
+        <section class="coffee-quiz section-padding" id="quiz" aria-label="Cuestionario de café">
+            <div class="container">
+                <div class="quiz-wrapper frame-animate scale-in">
+                    <div class="quiz-decoration" aria-hidden="true">
+                        <div class="quiz-blob"></div>
+                    </div>
+                    <div class="quiz-inner">
+                        <span class="section-eyebrow">Descubre tu match</span>
+                        <h2 class="section-title">¿Qué café va con<br>tu mood hoy?</h2>
+
+                        <!-- Progress Bar -->
+                        <div class="quiz-progress" id="quiz-progress" aria-label="Progreso del quiz">
+                            <div class="progress-bar" id="progress-bar" style="width: 33%"></div>
+                        </div>
+
+                        <div class="quiz-box" id="quiz-box">
+                            <div id="quiz-question-container">
+                                <h3 class="quiz-question" id="quiz-question">1. ¿Cómo te sientes en este momento?</h3>
+                                <div class="quiz-options" id="quiz-options">
+                                    <button class="btn btn-outline quiz-btn" data-value="energico">Con mucha energía</button>
+                                    <button class="btn btn-outline quiz-btn" data-value="relajado">Buscando relajarme</button>
+                                </div>
+                            </div>
+                            <div id="quiz-result-container" class="hidden">
+                                <div class="result-card">
+                                    <i class="ph ph-sparkle result-icon"></i>
+                                    <h3>Tu match es: <span class="text-terracotta" id="result-name">—</span></h3>
+                                    <p id="result-desc">—</p>
+                                    <div class="result-actions">
+                                        <a href="#shop" class="btn btn-primary">Comprarlo ahora</a>
+                                        <button class="btn btn-text" id="quiz-reset">
+                                            <i class="ph ph-arrow-counter-clockwise"></i> Intentar de nuevo
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== COMUNIDAD ===================== -->
+        <section class="community section-padding bg-cream" id="comunidad" aria-label="Comunidad y arte">
+            <div class="container">
+                <div class="section-header text-center frame-animate fade-up">
+                    <span class="section-eyebrow">@CorazonDeMexico</span>
+                    <h2 class="section-title">Comunidad & Arte</h2>
+                    <p class="section-desc">Etiquétanos y sé parte de nuestra galería digital.</p>
+                </div>
+
+                <div class="ig-grid frame-animate stagger-up">
+                    <div class="ig-item">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=600&auto=format&fit=crop" alt="Arte en taza de café" loading="lazy">
+                        <div class="ig-overlay"><i class="ph ph-instagram-logo"></i></div>
+                    </div>
+                    <div class="ig-item ig-tall">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop" alt="Barista vertiendo café" loading="lazy">
+                        <div class="ig-overlay"><i class="ph ph-instagram-logo"></i></div>
+                    </div>
+                    <div class="ig-item">
+                        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95efed?q=80&w=600&auto=format&fit=crop" alt="Merch de autor" loading="lazy">
+                        <div class="ig-overlay"><i class="ph ph-instagram-logo"></i></div>
+                    </div>
+                    <div class="ig-item">
+                        <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?q=80&w=600&auto=format&fit=crop" alt="Comunidad en cafetería" loading="lazy">
+                        <div class="ig-overlay"><i class="ph ph-instagram-logo"></i></div>
+                    </div>
+                    <div class="ig-item ig-wide">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=900&auto=format&fit=crop" alt="Café preparado" loading="lazy">
+                        <div class="ig-overlay"><i class="ph ph-instagram-logo"></i></div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-8 frame-animate fade-up">
+                    <a href="#" class="btn btn-outline">
+                        <i class="ph ph-instagram-logo"></i> Seguir en Instagram
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== BREW GUIDES ===================== -->
+        <section class="brew-guides section-padding" id="brew-guides" aria-label="Guías de preparación">
+            <div class="container">
+                <div class="section-header frame-animate fade-up">
+                    <span class="section-eyebrow">Educación</span>
+                    <h2 class="section-title">Brew Guides</h2>
+                    <p class="section-desc">Prepara como un barista en casa.</p>
+                </div>
+
+                <div class="guides-grid frame-animate stagger-up">
+                    <a href="#" class="guide-card">
+                        <div class="guide-img" style="background-image: url('https://images.unsplash.com/photo-1544244015-0df20005ca7b?q=80&w=800&auto=format&fit=crop');" role="img" aria-label="Guía V60"></div>
+                        <div class="guide-content">
+                            <span class="guide-time"><i class="ph ph-clock"></i> 4 min</span>
+                            <h3>V60 Púrpura</h3>
+                            <p>Claridad y notas afrutadas con precisión.</p>
+                            <span class="read-more">Ver guía <i class="ph ph-arrow-right"></i></span>
+                        </div>
+                    </a>
+                    <a href="#" class="guide-card">
+                        <div class="guide-img" style="background-image: url('https://images.unsplash.com/photo-1513254921935-4309dd0a8274?q=80&w=800&auto=format&fit=crop');" role="img" aria-label="Guía Prensa Francesa"></div>
+                        <div class="guide-content">
+                            <span class="guide-time"><i class="ph ph-clock"></i> 5 min</span>
+                            <h3>Prensa Francesa</h3>
+                            <p>Cuerpo robusto e intenso sin filtros.</p>
+                            <span class="read-more">Ver guía <i class="ph ph-arrow-right"></i></span>
+                        </div>
+                    </a>
+                    <a href="#" class="guide-card">
+                        <div class="guide-img" style="background-image: url('https://images.unsplash.com/photo-1610632380989-680fe06591e1?q=80&w=800&auto=format&fit=crop');" role="img" aria-label="Guía AeroPress"></div>
+                        <div class="guide-content">
+                            <span class="guide-time"><i class="ph ph-clock"></i> 3 min</span>
+                            <h3>AeroPress</h3>
+                            <p>Versátil, creativo y sin complicaciones.</p>
+                            <span class="read-more">Ver guía <i class="ph ph-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== VISÍTANOS ===================== -->
+        <section class="visit-section" id="visita" aria-label="Visítanos en la Condesa">
+            <div class="visit-bg parallax-element" data-parallax="0.15"
+                 style="background-image: url('https://images.unsplash.com/photo-1525193612562-0ec53b0e5d7c?q=80&w=2670&auto=format&fit=crop');"></div>
+            <div class="visit-overlay" aria-hidden="true"></div>
+
+            <div class="container visit-content">
+                <div class="visit-left frame-animate fade-right">
+                    <span class="section-eyebrow eyebrow-light">Encuéntranos</span>
+                    <h2 class="section-title title-light">Ven a la<br><em>Condesa.</em></h2>
+                    <p class="visit-desc">
+                        El espacio donde el café se convierte en conversación, arte y comunidad.
+                    </p>
+                    <div class="visit-ctas">
+                        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="ph ph-map-pin"></i> Ver en Maps
+                        </a>
+                        <a href="tel:+525500000000" class="btn btn-outline-light">
+                            <i class="ph ph-phone"></i> Llamar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="visit-right frame-animate fade-left">
+                    <div class="visit-info-card">
+                        <div class="visit-address">
+                            <i class="ph ph-map-pin-simple-area"></i>
+                            <div>
+                                <strong>Iztaccíhuatl 16</strong>
+                                <span>Hipódromo Condesa, CDMX</span>
+                            </div>
+                        </div>
+
+                        <div class="visit-hours">
+                            <h4><i class="ph ph-clock-afternoon"></i> Horarios</h4>
+                            <div class="hours-grid">
+                                <span>Lun — Vie</span><span>7:00 — 20:00</span>
+                                <span>Sábado</span><span>8:00 — 21:00</span>
+                                <span>Domingo</span><span>8:00 — 19:00</span>
+                            </div>
+                        </div>
+
+                        <div class="visit-features">
+                            <span class="feature-tag"><i class="ph ph-wifi-high"></i> WiFi</span>
+                            <span class="feature-tag"><i class="ph ph-dog"></i> Pet Friendly</span>
+                            <span class="feature-tag"><i class="ph ph-bicycle"></i> Bike Parking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="main-footer" aria-label="Pie de página">
+        <div class="alebrije-strip footer-strip" aria-hidden="true">
+            <div class="strip-seg" style="background:var(--accent-lilac)"></div>
+            <div class="strip-seg" style="background:var(--accent-berry)"></div>
+            <div class="strip-seg" style="background:var(--accent-ochre)"></div>
+            <div class="strip-seg" style="background:var(--accent-teal)"></div>
+            <div class="strip-seg" style="background:var(--accent-terracotta)"></div>
+        </div>
+
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2 class="logo-text">Corazón de México</h2>
+                <p>Iztaccíhuatl 16, Condesa.<br>Ciudad de México.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explorar</h4>
+                <ul>
+                    <li><a href="#shop">Tienda</a></li>
+                    <li><a href="#suscripciones">Suscripciones</a></li>
+                    <li><a href="#artistas">Merch de Autor</a></li>
+                    <li><a href="#brew-guides">Talleres y Eventos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">FAQ y Envíos</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Mayoristas</a></li>
+                    <li><a href="#">Términos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Únete a la familia</h4>
+                <p>Arte y café directo a tu inbox.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="tu@correo.com" required aria-label="Correo electrónico">
+                    <button type="submit" aria-label="Suscribirse">
+                        <i class="ph ph-paper-plane-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Corazón de México · Hecho con <i class="ph ph-heart-straight"></i> en la Condesa.</p>
+        </div>
+    </footer>
+
+    <!-- ===================== SIDE CART DRAWER ===================== -->
+    <div class="cart-drawer" id="cart-drawer" role="dialog" aria-label="Tu carrito">
+        <div class="drawer-header">
+            <h3><i class="ph ph-shopping-bag"></i> Tu Carrito</h3>
+            <button class="close-btn" id="close-cart" aria-label="Cerrar carrito"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?q=80&w=200&auto=format&fit=crop" alt="Mezcla Oaxaca">
+                <div class="item-details">
+                    <h4>Mezcla Oaxaca "Alebrije"</h4>
+                    <p>Grano Entero · 250g</p>
+                    <div class="item-footer">
+                        <span class="price">$340 MXN</span>
+                        <div class="qty-control">
+                            <button aria-label="Reducir cantidad"><i class="ph ph-minus"></i></button>
+                            <span>1</span>
+                            <button aria-label="Aumentar cantidad"><i class="ph ph-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cross-sell-box">
+            <p class="cross-sell-title"><i class="ph ph-sparkle"></i> Agrega arte a tu pedido</p>
+            <div class="cross-sell-item">
+                <div class="cross-icon"><i class="ph ph-sticker"></i></div>
+                <div class="cross-info">
+                    <h5>Sticker Alebrije</h5>
+                    <span>$40 MXN</span>
+                </div>
+                <button class="btn btn-sm btn-outline" aria-label="Agregar sticker"><i class="ph ph-plus"></i></button>
+            </div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total Estimado</span>
+                <strong>$340 MXN</strong>
+            </div>
+            <button class="btn btn-primary btn-block">
+                <i class="ph ph-lock-simple"></i> Checkout seguro
+            </button>
+            <button class="btn btn-outline btn-block">
+                <i class="ph ph-map-pin"></i> Pickup en Condesa
+            </button>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="cart-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
